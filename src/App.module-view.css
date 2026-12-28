@@ -1,0 +1,197 @@
+fieldset[data-ui-067f1235] {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.examples[data-ui-067f1235] {
+  gap: 6px;
+}
+.examples button[data-ui-067f1235] {
+  color: var(--accent);
+  background: var(--tint);
+  border-radius: 7px;
+  font-size: 12px;
+  padding: 4px 9px;
+}
+.options[data-ui-067f1235],
+.inspect[data-ui-067f1235] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.toggle[data-ui-067f1235] {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 13px;
+  cursor: pointer;
+}
+.spread[data-ui-067f1235] {
+  justify-content: space-between;
+}
+.results[data-ui-067f1235] {
+  container-type: inline-size;
+}
+.prompt[data-ui-067f1235],
+.tokens[data-ui-067f1235],
+.heatmap[data-ui-067f1235] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.prompt[data-ui-067f1235] {
+  padding: 26px 12px;
+  border-radius: 12px;
+  background: var(--tint);
+  justify-content: center;
+  color: var(--accent);
+}
+.prompt span[data-ui-067f1235],
+.prompt strong[data-ui-067f1235] {
+  font-size: 20px;
+  display: grid;
+  place-content: center;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  width: 40px;
+  height: 50px;
+}
+.prompt strong[data-ui-067f1235] {
+  border: 1px dashed var(--accent);
+  background: transparent;
+  color: var(--accent);
+}
+.estimate[data-ui-067f1235] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(122px, 1fr));
+  gap: 10px;
+}
+.estimate div[data-ui-067f1235] {
+  padding: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--panel);
+  border-radius: 10px;
+}
+.estimate b[data-ui-067f1235] {
+  display: block;
+  font: 600 clamp(14px, 2.1cqi, 20px) var(--mono);
+  margin-top: 6px;
+  color: var(--text);
+}
+.tokens[data-ui-067f1235] {
+  border-block: 1px solid var(--line);
+  padding: 12px 0;
+}
+.tokens span[data-ui-067f1235] {
+  color: var(--muted);
+}
+.tokens button[data-ui-067f1235],
+.heatmap span[data-ui-067f1235] {
+  display: grid;
+  place-content: center;
+  border-radius: 6px;
+  width: 29px;
+  height: 32px;
+  font-size: 15px;
+  background: var(--tint);
+  color: var(--accent);
+}
+.tokens button[data-ui-067f1235]:hover {
+  outline: 1px solid var(--accent);
+}
+.tokens button[aria-pressed='true'][data-ui-067f1235] {
+  background: var(--brand);
+  color: white;
+}
+.inspect[data-ui-067f1235] {
+  gap: 24px;
+}
+.inspect h3[data-ui-067f1235] {
+  margin-bottom: 10px;
+}
+.heatmap[data-ui-067f1235] {
+  gap: 3px;
+  margin-bottom: 6px;
+}
+.heatmap span[data-ui-067f1235] {
+  background: color-mix(in srgb, var(--accent) var(--level), var(--surface));
+  color: var(--text);
+  font-size: 13px;
+  width: 24px;
+  height: 26px;
+}
+.bar[data-ui-067f1235] {
+  display: grid;
+  grid-template-columns: 22px 1fr 52px;
+  gap: 5px;
+  text-align: right;
+  align-items: center;
+  font: 12px var(--mono);
+  padding: 4px 0;
+}
+.bar b[data-ui-067f1235] {
+  text-align: left;
+  font-size: 14px;
+}
+.bar span[data-ui-067f1235],
+.bar i[data-ui-067f1235] {
+  display: block;
+  height: 8px;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.bar i[data-ui-067f1235] {
+  background: var(--accent);
+}
+summary[data-ui-067f1235] {
+  font-size: 13px;
+  color: var(--accent);
+}
+.response[data-ui-067f1235] {
+  white-space: pre-wrap;
+}
+.history[data-ui-067f1235] {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+}
+.history button[data-ui-067f1235] {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  align-items: center;
+  text-align: left;
+  padding: 10px;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.history button[data-ui-067f1235]:hover,
+.history [aria-pressed='true'][data-ui-067f1235] {
+  color: var(--accent);
+  background: var(--tint);
+}
+.history button b[data-ui-067f1235]:last-child {
+  text-align: right;
+}
+@container (max-width:610px) {
+  .inspect[data-ui-067f1235] {
+    grid-template-columns: 1fr;
+  }
+  .history button[data-ui-067f1235] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    font-size: 12px;
+  }
+  .history button b[data-ui-067f1235]:last-child {
+    text-align: left;
+  }
+  .prompt span[data-ui-067f1235],
+  .prompt strong[data-ui-067f1235] {
+    width: 26px;
+    height: 32px;
+    font-size: 15px;
+  }
+}

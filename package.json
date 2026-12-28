@@ -1,0 +1,49 @@
+{
+  "name": "tokengrove",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "start": "vite --host 127.0.0.1",
+    "dev": "vite --host 127.0.0.1",
+    "setup:compute": "node scripts/setup-compute.mjs",
+    "test:compute": "node scripts/test-compute.mjs",
+    "test": "npm run test:compute",
+    "test:ui": "playwright test",
+    "check": "npm run typecheck && npm run build && npm test"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/jetbrains-mono": "^5.2.0",
+    "@fontsource-variable/noto-sans-sc": "^5.2.0",
+    "@radix-ui/react-tooltip": "^1.5.2",
+    "@tanstack/react-query": "^5.108.10",
+    "lucide-react": "^1.96.0",
+    "mobx": "^7.1.9",
+    "mobx-react-lite": "^5.1.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "axe-core": "^4.11.4",
+    "tailwindcss": "^4.3.5",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  },
+  "description": "观察语言模型逐步生成的过程，估算上下文与缓存的内存开销。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tiammomo/tokengrove.git"
+  },
+  "license": "Apache-2.0"
+}

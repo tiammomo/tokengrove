@@ -1,0 +1,26 @@
+.desk-workspace {
+  display: grid;
+  grid-template-rows: 48px minmax(0, 1fr);
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--surface);
+}
+.project-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 clamp(12px, 2vw, 28px);
+  border-bottom: 1px solid var(--line);
+}
+.project-header strong { font-size: 16px; color: var(--accent); letter-spacing: -.025em; }
+.project-header span { color: var(--muted); font-size: 13px; }
+.project-header button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  margin-left: auto;
+}
+.project-header button:hover { color: var(--accent); background: var(--tint); }
+.desk-workspace > .tool { min-width: 0; min-height: 0; overflow: auto; }

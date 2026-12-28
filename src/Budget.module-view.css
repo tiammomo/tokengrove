@@ -1,0 +1,16 @@
+.summary[data-ui-d95e1a83] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+strong[data-ui-d95e1a83] {
+  font: 600 19px var(--mono);
+  color: var(--accent);
+}
+.budget[data-ui-d95e1a83] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(98px, 1fr));
+  gap: 12px;
+}
