@@ -1,5 +1,7 @@
 # TokenGrove · 语言模型推理实验
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [复现两次相同的续写](docs/USER_GUIDE.md#复现两次相同的续写) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 观察语言模型逐步生成的过程，估算上下文与缓存的内存开销。
 
 ![TokenGrove 界面](docs/preview.png)
